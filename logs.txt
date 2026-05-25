@@ -1,0 +1,10 @@
+May 25 18:01:10 server sshd[1234]: Failed password for root from 192.168.1.15 port 54321 ssh2
+May 25 18:01:22 server sshd[1235]: Accepted password for alice from 10.0.0.5 port 55210 ssh2
+May 25 18:02:01 server systemd[1]: Warning: service apache2 entered failed state
+May 25 18:02:45 server kernel: error: disk read failure on /dev/sda1
+May 25 18:03:10 server sshd[1236]: Failed password for admin from 8.8.8.8 port 60001 ssh2
+May 25 18:03:42 server httpd[777]: warning: suspicious request detected from 172.16.0.20
+May 25 18:04:15 server sshd[1237]: Failed password for guest from 203.0.113.10 port 60222 ssh2
+May 25 18:05:03 server cron[888]: job completed successfully
+May 25 18:05:44 server app[999]: ERROR: invalid API token used by user bob
+May 25 18:06:12 server sshd[1240]: Accepted publickey for root from 192.168.1.50 port 51111 ssh2
